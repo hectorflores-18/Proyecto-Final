@@ -8,7 +8,8 @@ typedef struct{
 } Prestamo;
 
 int main (){
-
+    Prestamo Prestamos[MAX_PRESTAMOS];
+    int totalPrestamos=0;
     int a=1;
     
     do
