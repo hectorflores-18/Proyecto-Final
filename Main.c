@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include<string.h>
 #define MAX_PRESTAMOS 100
 
 typedef struct{
