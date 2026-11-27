@@ -1,4 +1,11 @@
 #include <stdio.h>
+#define MAX_PRESTAMOS 100
+
+typedef struct{
+        char alumno[80];
+        char libro[80];
+        char fechaPrestamo[25];
+} Prestamo;
 
 int main (){
 
@@ -30,7 +37,7 @@ int main (){
                     case 2:
                         printf("RETARDO DE LIBROS\n");
                         break;
-
+                        
                     case 3:
                         a=0;
                         break;
