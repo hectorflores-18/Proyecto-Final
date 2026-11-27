@@ -18,7 +18,24 @@ int main (){
 
             case 2:
                 printf("ALUMNOS\n");
+                 printf (" 1.Prestamos de libros\n 2.Retado de libro\n 3.Salir\n Opcion: ");
+                scanf ("%d",&opc);
+                do{
+                    switch(opc)
+                    {
+                    case 1:
+                        printf("PRESTAMOS DE LIBROS\n");
+                        break;
 
+                    case 2:
+                        printf("RETARDO DE LIBROS\n");
+                        break;
+
+                    case 3:
+                        a=0;
+                        break;
+
+                }while (a);
                 break;
 
             case 3:
