@@ -24,7 +24,7 @@ int main (){
                     switch(opc)
                     {
                     case 1:
-                        printf("PRESTAMOS DE LIBROS\n");
+                        printf("PRESTAMOS DE LIBR0S\n");
                         break;
 
                     case 2:
