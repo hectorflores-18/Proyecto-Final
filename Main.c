@@ -26,7 +26,7 @@ int main (){
 
             case 2:
                 printf("ALUMNOS\n");
-                 printf (" 1.Prestamos de libros\n 2.Retado de libro\n 3.Salir\n Opcion: ");
+                 printf (" 1.Prestamos de libros\n 2.Retardo de libro\n 3.Salir\n Opcion: ");
                 scanf ("%d",&opcSub);
 
                     switch(opcSub)
