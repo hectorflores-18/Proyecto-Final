@@ -24,11 +24,21 @@ int main (){
                     switch(opc)
                     {
                     case 1:
-                        printf("PRESTAMOS DE LIBR0S\n");
+                        printf("PRESTAMOS DE LIBROS\n");
                         break;
 
                     case 2:
                         printf("RETARDO DE LIBROS\n");
+                            printf ("Nombre del alumnno: ");
+                            scanf(" %[^\n]",Datos.nombre );
+
+                            printf ("Libro a prestado: ");
+                            scanf(" %[^\n]",Datos.Libro );
+
+                            printf ("ID del libro: ");
+                            scanf("%d",&Datos.ID );
+
+                           printf("\nAlumno: %s | Libro: %s | ID: %d\n", Datos.nombre, Datos.Libro, Datos.ID);
                         break;
 
                     case 3:
