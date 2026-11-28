@@ -1,7 +1,5 @@
 #include <stdio.h>
 
-#include "Funciones/Diseno/Menus_Diseno.h"
-
 int main (){
 
     int salida = 0;
@@ -10,14 +8,14 @@ int main (){
     do
     {
         
-        Menu1();
+        menuDMain();
 
         scanf("%d", &opcion);
 
         switch (opcion)
         {
             case 1:
-                printf("LIBROS\n");
+                menuLibros();
                 break;
 
             case 2:
@@ -37,4 +35,4 @@ int main (){
     } while (salida);
 
     return 0;
-    }
+}
