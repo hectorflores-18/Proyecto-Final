@@ -1,10 +1,14 @@
 #include <stdio.h>
 
-#include "Funciones/Diseno/Menus_Diseno.h"
+#include "Funciones/Diseno/Diseno_H.h"
+#include "Funciones/Casos_Desborde/Desbordes_H.h"
+#include "Funciones/Libros/Libros_H.h"
+
 
 
 int main (){
 
+<<<<<<< HEAD
     int a=1;
 
     do
@@ -12,12 +16,28 @@ int main (){
         int opc;
 
         menu1();
+=======
+    Libro inventario[Max_Libros];
+    int totalLibros = 0;                    // Se necesita guardar <----------
+    int siguienteId = 1;                    // Se necesita guardar <----------
 
-        scanf("%d", &opc);
-        switch (opc)
+    // Se va a ejecutar la carga de datos <-------
+
+    int opcion;
+    
+
+    do
+    {
+        
+        menuDMain();
+>>>>>>> Hector
+
+        opcion = leerOpcion(1, 4);
+
+        switch (opcion)
         {
             case 1:
-                printf("LIBROS\n");
+                menuLibros();
                 break;
 
             case 2:
@@ -30,11 +50,10 @@ int main (){
                 break;
 
             case 4:
-                a=0;
                 break;
         }
 
-    } while (a);
+    } while (opcion != 4);
 
     return 0;
-    }
+}
