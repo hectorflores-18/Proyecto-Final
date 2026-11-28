@@ -2,21 +2,16 @@
 
 #include "Funciones/Diseno/Menus_Diseno.h"
 
+
 int main (){
 
-    printf("Hola5");
-    printf("Hola6");
-
-
     int a=1;
-    
-    printf("Hola2");
 
     do
     {
         int opc;
-        
-        Menu1();
+
+        menu1();
 
         scanf("%d", &opc);
         switch (opc)
