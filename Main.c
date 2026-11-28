@@ -4,6 +4,8 @@
 
 int main (){
 
+    printf("Hola4");
+
     int a=1;
     
     printf("Hola2");
