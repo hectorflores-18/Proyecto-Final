@@ -12,8 +12,8 @@ typedef struct{
 int main (){
     Prestamo Prestamos[MAX_PRESTAMOS];
     int totalPrestamos=0;
-    int a=1, b==1;
-    
+    int a=1, b=1;
+
     do
     {
         int opc,opcSub;
@@ -56,6 +56,7 @@ int main (){
                         else{
                             printf("Limite de prestamos alcanzado.\n");
                         }
+                        break;
 
                     case 2:
                         printf("RETARDO DE LIBROS\n");
@@ -63,15 +64,18 @@ int main (){
                             printf ("Nombre del alumnno:%s ", Prestamos[i].alumno);
                             printf ("\nLibro a prestado: %s", Prestamos[i].libro);
                             printf ("\nID del libro: %d",Prestamos[i].ID);
-                            printf ("\nFecha de prestamo: %s",Prestamos[].fechaPrestamo);
+                            printf ("\nFecha de prestamo: %s",Prestamos[i].fechaPrestamo);
                         }
-                        
+                        break ;
+
+
                     case 3:
                         b=0;
                         break;
+                    }
 
                 }while (b==1);
-                break;
+
 
             case 3:
                 printf("ESTADISTICAS\n");
@@ -85,4 +89,4 @@ int main (){
     } while (a==1);
 
     return 0;
-    }
+}
