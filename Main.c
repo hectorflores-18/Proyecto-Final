@@ -1,16 +1,26 @@
 #include <stdio.h>
 
+#include "Funciones/Diseno/Diseno_H.h"
+#include "Funciones/Casos_Desborde/Desbordes_H.h"
+#include "Funciones/Libros/Libros_H.h"
+
+
 int main (){
 
-    int salida = 0;
+    Libro inventario[Max_Libros];
+    int totalLibros = 0;                    // Se necesita guardar <----------
+    int siguienteId = 1;                    // Se necesita guardar <----------
+
+
     int opcion;
+    
 
     do
     {
         
         menuDMain();
 
-        scanf("%d", &opcion);
+        opcion = leerOpcion(1, 4);
 
         switch (opcion)
         {
@@ -28,11 +38,10 @@ int main (){
                 break;
 
             case 4:
-                salida = 1;
                 break;
         }
 
-    } while (salida);
+    } while (opcion != 4);
 
     return 0;
 }

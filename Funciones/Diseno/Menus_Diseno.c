@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int menuDMain(){
+void menuDMain(){
 
     printf("\n");
     printf("==================================================\n\n");
@@ -20,29 +20,26 @@ int menuDMain(){
 
     printf("  Seleccione una opcion: ");
     
-    return 0;
 }
 
-int menuDLibros(){
+void menuDLibros(){
 
     printf("\n");
     printf("==================================================\n\n");
 
-    printf("             SISTEMA DE LA BIBLIOTECA             \n");
-    printf("                Gestion de libros             \n\n");
+    printf("             SISTEMA DE LA BIBLIOTECA             \n\n");
     
     printf("==================================================\n\n");
 
-    printf("                  MENU PRINCIPAL                  \n\n");
+    printf("           MENU DE LA GESTION DE LIBROS           \n\n");
 
-    printf("  1. Busqueda de libros\n");
-    printf("  2. Administrar libros\n");
-    printf("  3. Estadisticas y reportes\n");
+    printf("  1. Inventario\n");
+    printf("  2. Busqueda de libros\n");
+    printf("  3. Administrar libros\n");
     printf("  4. Regresar al menu principal\n\n");
 
     printf("--------------------------------------------------\n\n");
-    
+
     printf("  Seleccione una opcion: ");
     
-    return 0;
 }

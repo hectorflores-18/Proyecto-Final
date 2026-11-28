@@ -1,0 +1,7 @@
+#ifndef Diseno_H
+#define Diseno_H
+
+void menuDMain();
+void menuDLibros();
+
+#endif

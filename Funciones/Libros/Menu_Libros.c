@@ -1,8 +1,10 @@
 #include <stdio.h>
 
-int menuLibros (){
+#include "Funciones/Diseno/Diseno_H.h"
+#include "Funciones/Casos_Desborde/Desbordes_H.h"
 
-    int salida = 0;
+void menuLibros (){
+
     int opcion;
 
     do
@@ -10,29 +12,27 @@ int menuLibros (){
         
         menuDLibros();
 
-        scanf("%d", &opcion);
+        opcion = leerOpcion(1, 4);
 
         switch (opcion)
         {
             case 1:
-                printf("BUSQUEDA\n");
+                printf("INVENTARIO\n");
                 break;
-            
+
             case 2:
-                printf("ADMINISTRAR LIBROS\n");
+                printf("BUSQUEDA\n");
 
                 break;
 
             case 3:
-                printf("ESTADISTICAS\n");
+                printf("ADMINISTRAR LIBROS\n");
                 break;
 
             case 4:
-                salida = 1;
                 break;
         }
 
-    } while (salida);
+    } while (opcion != 4);
 
-    return 0;
 }
