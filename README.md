@@ -13,7 +13,9 @@
 > - Gestionar préstamos de alumnos.
 > - Controlar retrasos en devoluciones.
 > - Obtener estadísticas, como el libro más prestado.
+## Diagrama de arbol del programa.
+
 <div align="center">
 <img src="https://github.com/hectorflores-18/Proyecto-Final/blob/main/Portada/Diagrama.png?raw=true" width="70%"/>
 </div>
-## Diagrama de arbol del programa
+
