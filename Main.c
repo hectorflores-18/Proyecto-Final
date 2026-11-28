@@ -26,6 +26,9 @@ int main (){
                 break;
 
             case 2:
+                  int b=1;
+               int opcSub;
+               do{
                 printf("ALUMNOS\n");
                  printf (" 1.Prestamos de libros\n 2.Retardo de libro\n 3.Salir\n Opcion: ");
                 scanf ("%d",&opcSub);
@@ -34,17 +37,19 @@ int main (){
                     {
                     case 1:
                         printf("PRESTAMOS DE LIBROS\n");
-                        if (totalPrestamos <MAX_PRESTAMOS){
-                            printf("Nombre del alumno: ");
+                        if (totalPrestamos < MAX_PRESTAMOS){
+                            printf("Nombre del alumno:\n");
                             scanf(" %79[^\n", Prestamos[totalPrestamos].alumno);
 
-                            printf("Libro prestado: ");
-                            scanf( "%79[^\n]", Prestamos[totalPrestamos].libro);
+                            printf("Libro prestado:\n");
+                            scanf( " %79[^\n]", Prestamos[totalPrestamos].libro);
 
-                            printf("Fecha de prestamo (dd/mm/aaaa): ");
-                            scanf("%24s", Prestamos[totalPrestamos].fechaPrestamo);
+                            printf("Fecha de prestamo (dd/mm/aaaa):\n");
+                            scanf(" %24s", Prestamos[totalPrestamos].fechaPrestamo);
 
                             totalPrestamos++;
+                        } else{
+                            printf("Limite de prestamos alcanzado.\n");
                         }
                         b=0;
                         break;
