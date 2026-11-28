@@ -43,3 +43,24 @@ void menuDLibros(){
     printf("  Seleccione una opcion: ");
     
 }
+
+void menuDALibros(){
+    
+    printf("\n");
+    printf("==================================================\n\n");
+
+    printf("             SISTEMA DE LA BIBLIOTECA             \n\n");
+    
+    printf("==================================================\n\n");
+
+    printf("         MENU DE ADMINISTRACION DE LIBROS         \n\n");
+
+    printf("  1. Agregar libro\n");
+    printf("  2. Editar cantidades\n");
+    printf("  3. Regresar al menu de gestion de libros\n\n");
+
+    printf("--------------------------------------------------\n\n");
+
+    printf("  Seleccione una opcion: ");
+
+}

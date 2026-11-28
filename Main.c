@@ -11,6 +11,7 @@ int main (){
     int totalLibros = 0;                    // Se necesita guardar <----------
     int siguienteId = 1;                    // Se necesita guardar <----------
 
+    // Se va a ejecutar la carga de datos <-------
 
     int opcion;
     

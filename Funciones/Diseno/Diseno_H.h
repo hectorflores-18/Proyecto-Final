@@ -3,5 +3,6 @@
 
 void menuDMain();
 void menuDLibros();
+void menuDALibros();
 
 #endif
