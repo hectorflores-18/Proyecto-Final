@@ -1,23 +1,24 @@
 #include <stdio.h>
 
+#include "Funciones/Diseno/Menus_Diseno.h"
+
 int main (){
 
-    switch (opciones)
-    {
-    case constant expression:
-        /* code */
-        break;
+    int a=1;
     
+    printf("Hola2");
+
     do
     {
         int opc;
-        printf("Elige una opcion\n");
-        printf(" 1.Libros\n 2.Alumnos\n 3.Estadisticas\n 4.Salir\n Opcion: ");
+        
+        Menu1();
+
         scanf("%d", &opc);
         switch (opc)
         {
             case 1:
-                printf ("LIBROS\n");
+                printf("LIBROS\n");
                 break;
 
             case 2:

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/hectorflores-18/Proyecto-Final/blob/main/inicio/proyec.jpg?raw=true" width="70%"/>
+<img src="https://github.com/hectorflores-18/Proyecto-Final/blob/main/Portada/proyec.jpg?raw=truee" width="70%"/>
 </div>
 
 ## QUE ES?
@@ -13,3 +13,9 @@
 > - Gestionar préstamos de alumnos.
 > - Controlar retrasos en devoluciones.
 > - Obtener estadísticas, como el libro más prestado.
+## Diagrama de arbol del programa.
+
+<div align="center">
+<img src="https://github.com/hectorflores-18/Proyecto-Final/blob/main/Portada/Diagrama.png?raw=true" width="70%"/>
+</div>
+
