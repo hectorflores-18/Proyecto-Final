@@ -4,22 +4,17 @@
 
 int main (){
 
-    printf("Hola5");
-    printf("Hola6");
-
-
-    int a=1;
-    
-    printf("Hola2");
+    int salida = 0;
+    int opcion;
 
     do
     {
-        int opc;
         
         Menu1();
 
-        scanf("%d", &opc);
-        switch (opc)
+        scanf("%d", &opcion);
+
+        switch (opcion)
         {
             case 1:
                 printf("LIBROS\n");
@@ -35,11 +30,11 @@ int main (){
                 break;
 
             case 4:
-                a=0;
+                salida = 1;
                 break;
         }
 
-    } while (a);
+    } while (salida);
 
     return 0;
     }
