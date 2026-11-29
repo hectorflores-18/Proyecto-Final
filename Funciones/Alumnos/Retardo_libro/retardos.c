@@ -1,18 +1,40 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-#define MAX_PRESTAMOS 1000
+#define MAX_PRESTAMOS 100
 #define DIAS_LIMITE 7
 
-typedef struct prestamos{
+typedef struct {
     char alumno[80];
     char libro[80];
     char fechaPrestamo[20];
     int ID;
-};
+} Prestamos;
 
 void verificarRetardos(Prestamos lista[], int total, int diaActual) {
-    int i;
     int diaPrestamo;
     int diasTranscurridos;
     int diasRetardo;
+
+     printf("\n   RETARDOS DE LIBROS    \n");
+
+
+    for (i = 0; i < total; i++) {
+        diaPrestamo = atoi(lista[i].fechaPrestamo);
+
+        if (diaActual >= diaPrestamo) {
+            diasTranscurridos = diaActual - diaPrestamo;
+        } else {
+            diasTranscurridos = (30 - diaPrestamo) + diaActual;
+        }
+
+        if (diasTranscurridos > DIAS_LIMITE) {
+            diasRetardo = diasTranscurridos - DIAS_LIMITE;
+            printf("Alumno: %s | ID: %d | Libro: %s | Días de retardo: %d\n",
+                   lista[i].alumno,
+                   lista[i].ID,
+                   lista[i].libro,
+                   diasRetardo);
+        }
+    }
+}
