@@ -21,6 +21,5 @@ void solicitudAgregar(Libro inventario[], int *totalLibros, int *siguienteId){
     cantidad = leerEntero("\n  Ingrese cantidad de ejemplares: ", 0, 9999);
 
     agregarLibro(inventario, totalLibros, *siguienteId, titulo, cantidad);
-    siguienteId++;
 
 }

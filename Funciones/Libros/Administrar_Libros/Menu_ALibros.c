@@ -21,7 +21,7 @@ void menuLibros (){
                 break;
 
             case 2:
-                printf("EDITAR CANTIDAD\n");
+                printf("EDITAR CANTIDADES\n");
 
                 break;
 
