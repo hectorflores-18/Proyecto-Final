@@ -30,10 +30,10 @@ void verificarRetardos(Prestamos lista[], int total, int diaActual) {
 
         if (diasTranscurridos > DIAS_LIMITE) {
             diasRetardo = diasTranscurridos - DIAS_LIMITE;
-            printf("Alumno: %s | ID: %d | Libro: %s | Días de retardo: %d\n",
+            printf("Alumno: %s | Libro: %s | ID: %d | Días de retardo: %d\n",
                    lista[i].alumno,
-                   lista[i].ID,
                    lista[i].libro,
+                   lista[i].ID,
                    diasRetardo);
         }
     }
