@@ -19,7 +19,7 @@ int i = 0, j, Total = 0, posicion = 1;
         printf("Error al crear el archivo);
         return 1;
       }
-  While(i < 100 && fscanf (falta aqui el archivo,"%49,%d", libros[i].nombre &libros[i].prestamos) == 2){
+  While(i < 100 && fscanf (archivo,"%49[^,]%d", libros[i].nombre &libros[i].prestamos) == 2){
 
   if (libros[i].prestamos > 0){
         i++;
