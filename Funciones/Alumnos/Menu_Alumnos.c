@@ -10,13 +10,11 @@
                     {
                     case 1:
                     //Funcion para registrar
-                     registrarPrestamo(inventario, totalLibros, prestamos, totalPrestamos
+                     registrarPrestamo(inventario, totalLibros, prestamos, totalPrestamos);
                         break;
 
                     case 2:
                      mostrarRetardos(prestamos,*totalPrestamos);
-                       
-                        
                         break ;
                         
                      case 3:
