@@ -3,8 +3,10 @@
 
 void Menuestadsiticas(void);
 
+
+
 typedef struct {
 int id;
 char titulo;
 int EjemplaresTotales
-int Ejemplarmas prestado
+int Ejemplarmasprestado
