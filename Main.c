@@ -30,15 +30,19 @@ int main (){
                 break;
 
             case 2:
+                //Debe de redirigir a menu alumnos
                 printf("ALUMNOS\n");
 
                 break;
 
             case 3:
+                //Debe redirigir a menu estadisticas
                 printf("ESTADISTICAS\n");
                 break;
 
             case 4:
+                //Guardar datos y salir
+                
                 break;
         }
 
