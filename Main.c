@@ -5,18 +5,8 @@
 #include "Funciones/Libros/Libros_H.h"
 
 
-
 int main (){
 
-<<<<<<< HEAD
-    int a=1;
-
-    do
-    {
-        int opc;
-
-        menu1();
-=======
     Libro inventario[Max_Libros];
     int totalLibros = 0;                    // Se necesita guardar <----------
     int siguienteId = 1;                    // Se necesita guardar <----------
@@ -30,7 +20,6 @@ int main (){
     {
         
         menuDMain();
->>>>>>> Hector
 
         opcion = leerOpcion(1, 4);
 
