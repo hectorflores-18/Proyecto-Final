@@ -1,57 +1,55 @@
 #include <stdio.h>
-#include "Funciones/Alumnos/Alumnos_H.h"
-#include "Funciones/Libros/Libros_H.h"
-#include "Funciones/Tiempo/Tiempo_H.h"
+#include <stdlib.h>
 
-#ifndef Multa_Dia
-#define Multa_Dia 10.0
-#endif
+#define MAX_PRESTAMOS 100
+#define DIAS_LIMITE 7
+#define DIAS_MULTA 3
+#define MONTO_MULTA 10.0
 
-void listarPrestamosVencidos(Libro inventario[], int totalLibros, Prestamo prestamos[], int totalPrestamos) {
-    printf("\nPRESTAMOS VENCIDOS Y MULTAS\n");
+typedef struct Prestamos{
+    char alumno[80];
+    char libro[80];
+    char fechaPrestamo[20];
+    int ID;
+    float multa;
+};
 
-    if (totalPrestamos <= 0) {
-        printf("No hay prestamos registrados.\n");
-        return;
-    }
+void verificarRetardos(Prestamos lista[], int total, int diaActual) 
+{
+    int diaPrestamo;
+    int diasTranscurridos;
+    int diasRetardo;
 
-    Fecha fechaConsulta = leerFecha("Ingresa la fecha de consulta:");
-    int encontrados = 0;
-    double totalMultas = 0.0;
+     printf("\n   RETARDOS DE LIBROS    \n");
 
-    for (int i = 0; i < totalPrestamos; i++) {
-        if (prestamos[i].devuelto == 0) {
-            int diasRetraso = diasEntreFechas(prestamos[i].fechaLimite, fechaConsulta);
 
-            if (diasRetraso > 0) {
-                double multa = diasRetraso * Multa_Dia;
-                totalMultas += multa;
+    for (i = 0; i < total; i++) 
+    {
+        diaPrestamo = atoi(lista[i].fechaPrestamo);
+        lista[i].multa = 0.0;
 
-                const char *tituloLibro = "Libro no encontrado";
-                for (int j = 0; j < totalLibros; j++) {
-                    if (inventario[j].id == prestamos[i].idLibro) {
-                        tituloLibro = inventario[j].titulo;
-                        break;
-                    }
-                }
-
-                encontrados++;
-                printf("\n%d) Alumno: %s\n", encontrados, prestamos[i].alumno);
-                printf("   Libro: %s (ID %d)\n", tituloLibro, prestamos[i].idLibro);
-                printf("   Fecha prestamo: ");
-                imprimirFecha(prestamos[i].fechaPrestamo);
-                printf(" | Fecha limite: ");
-                imprimirFecha(prestamos[i].fechaLimite);
-                printf("\n   Dias de retraso: %d | Multa: $%.2f\n", diasRetraso, multa);
-            }
+        if (diaActual >= diaPrestamo) 
+        {
+            diasTranscurridos = diaActual - diaPrestamo;
+        } else {
+            diasTranscurridos = (30 - diaPrestamo) + diaActual;
         }
-    }
 
-    if (encontrados == 0) {
-        printf("No hay prestamos vencidos para la fecha ");
-        imprimirFecha(fechaConsulta);
-        printf(".\n");
-    } else {
-        printf("\nTotal de prestamos vencidos: %d | Multa acumulada: $%.2f\n", encontrados, totalMultas);
+        if (diasTranscurridos > DIAS_LIMITE) 
+        {
+            diasRetardo = diasTranscurridos - DIAS_LIMITE;
+            printf("Alumno: %s | Libro: %s | ID: %d | Días de retardo: %d\n",
+                   lista[i].alumno,
+                   lista[i].libro,
+                   lista[i].ID,
+                   diasRetardo);
+                   if (diasRetardo > DIAS_MULTA)
+                   {
+                    lista[i].multa = MONTO_MULTA;
+                    
+                    printf("Multa por retardo: %.2f\n", lista[i].multa);
+                   }
+                   
+        }
     }
 }

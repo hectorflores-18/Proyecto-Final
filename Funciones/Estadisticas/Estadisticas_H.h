@@ -1,9 +1,7 @@
-#ifndef Estadisticas_H
-#define Estadisticas_H
+#ifndef Estadisticas_H.h
+#define Estadisticas_H.h
 
-#include "Funciones/Libros/Libros_H.h"
-#include "Funciones/Alumnos/Alumnos_H.h"
 
-void libroMasPrestadoDelMes(Libro inventario[], int totalLibros, Prestamo prestamos[], int totalPrestamos);
 
-#endif
+
+typedef struct {
