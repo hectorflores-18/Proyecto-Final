@@ -35,7 +35,7 @@ void registrarPrestamo(Libro inventario[], int totalLibros, Prestamo prestamos[]
             buffer[len - 1] = '\0';
             len--;
         } else {
-            // No cupo el '\n' en buffer: se paso de largo, limpiamos el resto de la linea
+           
             int c;
             while ((c = getchar()) != '\n' && c != EOF) { }
             printf("Error: el nombre excede los 79 caracteres. Intenta de nuevo.\n");
