@@ -1,4 +1,3 @@
-// Funciones/Persistencia/Persistencia.c
 #include <stdio.h>
 #include "Funciones/Persistencia/Persistencia_H.h"
 
@@ -6,7 +5,7 @@ static void cargarLibros(Libro inventario[], int *totalLibros) {
     *totalLibros = 0;
     FILE *fp = fopen(Archivo_Libros, "rb");
     if (fp == NULL) {
-        return; // Primera vez: aún no existe el archivo
+        return;
     }
 
     int count = 0;
