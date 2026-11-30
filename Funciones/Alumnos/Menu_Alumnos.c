@@ -9,11 +9,11 @@
                     switch(opcSub)
                     {
                     case 1:
-                    
+                        subMenuPrestamos();
                         break;
 
                     case 2:
-                       
+                       verificarRetardos(lista,total,diaActual);
                         
                         break ;
                         
