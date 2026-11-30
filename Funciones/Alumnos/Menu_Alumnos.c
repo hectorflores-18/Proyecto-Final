@@ -1,27 +1,41 @@
 #include <stdio.h>
- int menuAlumnos(){
-     int opcSub;
-               do{
-                printf("ALUMNOS\n");
-                 printf (" 1.Prestamos de libros\n 2.Retardo de libro\n 3.Salir\n Opcion: ");
-                scanf ("%d",&opcSub);
 
-                    switch(opcSub)
-                    {
-                    case 1:
-                        subMenuPrestamos();
-                        break;
+#include "Funciones/Casos_Desborde/Desbordes_H.h"
+#include "Funciones/Libros/Libros_H.h"
+#include "Funciones/Tiempo/Tiempo_H.h"
+#include "Funciones/Alumnos/Alumnos_H.h"
+#include "Funciones/Diseno/Diseno_H.h"
 
-                    case 2:
-                       verificarRetardos(lista,total,diaActual);
-                        
-                        break ;
-                        
-                     case 3:
-                        b=0;
-                        break;
-                    }
+void menuAlumnos(Libro inventario[], int totalLibros, Prestamo prestamos[], int *totalPrestamos) {
+    int opcSub;
 
-                }while (b==1);
+    do {
+        
+        menuDAlumnos();
 
-return 0;}
+        opcSub = leerOpcion(1, 5);
+
+        switch (opcSub) {
+            case 1:
+                registrarPrestamo(inventario, totalLibros, prestamos, totalPrestamos);
+                break;
+
+            case 2:
+                listarPrestamosVigentes(inventario, totalLibros, prestamos, *totalPrestamos);
+                break;
+
+            case 3:
+                listarPrestamosVencidos(inventario, totalLibros, prestamos, *totalPrestamos);
+                break;
+
+            case 4:
+
+                devolverYLiquidarAdeudo(inventario, totalLibros, prestamos, *totalPrestamos);
+                break;
+
+            case 5:
+                printf("\nRegresando al menu principal...\n");
+                break;
+        }
+    } while (opcSub != 5);
+}
