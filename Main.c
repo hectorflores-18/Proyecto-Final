@@ -10,19 +10,20 @@ int main (){
     Libro inventario[Max_Libros];
     int totalLibros = 0;                    // Se necesita guardar <----------
     int siguienteId = 1;                    // Se necesita guardar <----------
-    //    FILE *archivo = fopen("datos.txt", "w");
+    //    FILE *archivo = fopen("datos.txt", "w"); <-- el nombre del folder la indicacion f open para abrirlo
 
-    //if (archivo == NULL) {
+    //if (archivo == NULL)  { <-- caso if hipotetico si no abre para que no tuene se manda un mensaje de seguridad
     
     //printf("Error al abrir el archivo\n");
     
-    //return 1;
+    //return 1; <-- regresa a la primera indicacion
     
     //}
 
-    //fprint
+    //fprint <-- creo le falta algo pero funciona como un printf, la f va al inicio ya que abriste el folder
 
     // Se va a ejecutar la carga de datos <-------
+    //fclose <-- sirve para cerrar el archivo
 
     int opcion;
     
