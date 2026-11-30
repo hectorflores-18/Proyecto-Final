@@ -10,6 +10,17 @@ int main (){
     Libro inventario[Max_Libros];
     int totalLibros = 0;                    // Se necesita guardar <----------
     int siguienteId = 1;                    // Se necesita guardar <----------
+    //    FILE *archivo = fopen("datos.txt", "w");
+
+    //if (archivo == NULL) {
+    
+    //printf("Error al abrir el archivo\n");
+    
+    //return 1;
+    
+    //}
+
+    //fprint
 
     // Se va a ejecutar la carga de datos <-------
 
