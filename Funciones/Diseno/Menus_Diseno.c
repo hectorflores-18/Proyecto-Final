@@ -64,27 +64,3 @@ void menuDALibros(){
     printf("  Seleccione una opcion: ");
 
 }
-
-
-void menuDAlumnos(){
-
-    printf("\n");
-    printf("==================================================\n\n");
-
-    printf("             SISTEMA DE LA BIBLIOTECA             \n\n");
-
-    printf("==================================================\n\n");
-
-    printf("                MENU DE ALUMNOS                   \n\n");
-
-    printf("  1. Prestamos de libros\n");
-    printf("  2. Prestamos vigentes sin retardo\n");
-    printf("  3. Retardo de libro\n");
-    printf("  4. Devolver libro / Liquidar adeudo\n");
-    printf("  5. Volver\n\n");
-
-    printf("--------------------------------------------------\n\n");
-
-    printf("  Seleccione una opcion: ");
-
-}

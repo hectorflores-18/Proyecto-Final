@@ -4,6 +4,5 @@
 void menuDMain();
 void menuDLibros();
 void menuDALibros();
-void menuDAlumnos();
 
 #endif
