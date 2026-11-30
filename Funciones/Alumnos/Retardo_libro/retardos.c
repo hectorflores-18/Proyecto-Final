@@ -53,3 +53,11 @@ void verificarRetardos(Prestamos lista[], int total, int diaActual)
         }
     }
 }
+    if (encontrados == 0) {
+        printf("No hay prestamos vencidos para la fecha ");
+        imprimirFecha(fechaConsulta);
+        printf(".\n");
+    } else {
+        printf("\nTotal de prestamos vencidos: %d | Multa acumulada: $%.2f\n", encontrados, totalMultas);
+    }
+}
