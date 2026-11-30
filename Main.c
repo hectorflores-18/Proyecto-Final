@@ -3,30 +3,23 @@
 #include "Funciones/Diseno/Diseno_H.h"
 #include "Funciones/Casos_Desborde/Desbordes_H.h"
 #include "Funciones/Libros/Libros_H.h"
+#include "Funciones/Alumnos/Alumnos_H.h"
+#include "Funciones/Estadisticas/Estadisticas_H.h"
+#include "Funciones/Persistencia/Persistencia_H.h"
 
 
 int main (){
 
     Libro inventario[Max_Libros];
-    int totalLibros = 0;                    // Se necesita guardar <----------
-    int siguienteId = 1;                    // Se necesita guardar <----------
-    //    FILE *archivo = fopen("datos.txt", "w"); <-- el nombre del folder la indicacion f open para abrirlo
-
-    //if (archivo == NULL)  { <-- caso if hipotetico si no abre para que no tuene se manda un mensaje de seguridad
+    int totalLibros = 0;
+    int siguienteId = 1;
     
-    //printf("Error al abrir el archivo\n");
-    
-    //return 1; <-- regresa a la primera indicacion
-    
-    //}
+    Prestamo prestamos[Max_Prestamos];
+    int totalPrestamos = 0;
 
-    //fprint <-- creo le falta algo pero funciona como un printf, la f va al inicio ya que abriste el folder
-
-    // Se va a ejecutar la carga de datos <-------
-    //fclose <-- sirve para cerrar el archivo
+    cargarDatos(inventario, &totalLibros, prestamos, &totalPrestamos);
 
     int opcion;
-    
 
     do
     {
@@ -38,22 +31,24 @@ int main (){
         switch (opcion)
         {
             case 1:
-                menuLibros();
+                menuLibros(inventario, &totalLibros, &siguienteId);
                 break;
 
             case 2:
-                //Debe de redirigir a menu alumnos
-                printf("ALUMNOS\n");
+                
+                menuAlumnos(inventario, totalLibros, prestamos, &totalPrestamos);
 
                 break;
 
             case 3:
-                //Debe redirigir a menu estadisticas
-                printf("ESTADISTICAS\n");
+                
+                libroMasPrestadoDelMes(inventario, totalLibros, prestamos, totalPrestamos);
                 break;
 
             case 4:
-                //Guardar datos y salir
+                
+                guardarDatos(inventario, totalLibros, prestamos, totalPrestamos);
+                printf("\nGuardando datos y saliendo...\n\n");
                 
                 break;
         }

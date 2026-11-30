@@ -2,8 +2,9 @@
 
 #include "Funciones/Diseno/Diseno_H.h"
 #include "Funciones/Casos_Desborde/Desbordes_H.h"
+#include "Funciones/Libros/Libros_H.h"
 
-void menuLibros (){
+void menuLibros (Libro inventario[], int *totalLibros, int *siguienteId){
 
     int opcion;
 
@@ -17,16 +18,18 @@ void menuLibros (){
         switch (opcion)
         {
             case 1:
-                printf("INVENTARIO\n");
+                
+                mostrarInventario(inventario, *totalLibros);
                 break;
 
             case 2:
-                printf("BUSQUEDA\n");
-
+                
+                menuBLibro(inventario, *totalLibros);
                 break;
 
             case 3:
-                printf("ADMINISTRAR LIBROS\n");
+
+                menuALibros(inventario, totalLibros, siguienteId);
                 break;
 
             case 4:
